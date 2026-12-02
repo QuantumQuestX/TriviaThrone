@@ -10,7 +10,7 @@
     "lint": "eslint \"triviathrone-client/src/main/resources/static/js/**/*.js\""
   },
   "devDependencies": {
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "prettier": "^3.5.3"
   }
 }
